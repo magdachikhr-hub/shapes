@@ -1,0 +1,60 @@
+$background_color: #1e1e1e;
+$box_background_color: #f57a7a;
+$whitish_box: #f7f9fa;
+$black: #000000;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  background-color: $background_color;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  div.container {
+    width: 234px;
+    height: 299px;
+    background-color: $box_background_color;
+    div.white_box {
+      background-color: $whitish_box;
+      width: 234px;
+      height: 234px;
+      border-radius: 20px;
+      margin-top: 20px;
+      position: relative;
+
+      div.circle {
+        height: 88px;
+        width: 88px;
+        border-radius: 50%;
+        position: absolute;
+        top: 73px;
+        right: 43px;
+
+        background-color: $black;
+      }
+      div.half_circle {
+        height: 70px;
+        width: 35px;
+        background-color: $black;
+        border-top-left-radius: 44px;
+        border-bottom-left-radius: 44px;
+        position: absolute;
+        top: 82px;
+        right: 131px;
+      }
+      div.small {
+        height: 44px;
+        width: 22px;
+        right: 166px;
+        top: 95px;
+      }
+    }
+  }
+}

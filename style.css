@@ -1,0 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  background-color: #1e1e1e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+main div.container {
+  width: 234px;
+  height: 299px;
+  background-color: #f57a7a;
+}
+main div.container div.white_box {
+  background-color: #f7f9fa;
+  width: 234px;
+  height: 234px;
+  border-radius: 20px;
+  margin-top: 20px;
+  position: relative;
+}
+main div.container div.white_box div.circle {
+  height: 88px;
+  width: 88px;
+  border-radius: 50%;
+  position: absolute;
+  top: 73px;
+  right: 43px;
+  background-color: #000000;
+}
+main div.container div.white_box div.half_circle {
+  height: 70px;
+  width: 35px;
+  background-color: #000000;
+  border-top-left-radius: 44px;
+  border-bottom-left-radius: 44px;
+  position: absolute;
+  top: 82px;
+  right: 131px;
+}
+main div.container div.white_box div.small {
+  height: 44px;
+  width: 22px;
+  right: 166px;
+  top: 95px;
+}/*# sourceMappingURL=style.css.map */
