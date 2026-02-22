@@ -1,12 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
 $background_color: #1e1e1e;
 $box_background_color: #f57a7a;
 $whitish_box: #f7f9fa;
 $black: #000000;
+$span_color: #606060;
 
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
 }
 
 main {
@@ -26,7 +30,7 @@ main {
       width: 234px;
       height: 234px;
       border-radius: 20px;
-      margin-top: 20px;
+      margin: 20px 0;
       position: relative;
 
       div.circle {
@@ -54,6 +58,14 @@ main {
         width: 22px;
         right: 166px;
         top: 95px;
+      }
+    }
+    p {
+      color: $black;
+      font-size: 18px;
+      font-weight: 400;
+      span {
+        color: $span_color;
       }
     }
   }

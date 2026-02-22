@@ -1,7 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
 }
 
 main {
@@ -22,7 +24,7 @@ main div.container div.white_box {
   width: 234px;
   height: 234px;
   border-radius: 20px;
-  margin-top: 20px;
+  margin: 20px 0;
   position: relative;
 }
 main div.container div.white_box div.circle {
@@ -49,4 +51,12 @@ main div.container div.white_box div.small {
   width: 22px;
   right: 166px;
   top: 95px;
+}
+main div.container p {
+  color: #000000;
+  font-size: 18px;
+  font-weight: 400;
+}
+main div.container p span {
+  color: #606060;
 }/*# sourceMappingURL=style.css.map */
